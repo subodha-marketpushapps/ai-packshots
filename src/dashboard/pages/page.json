@@ -1,0 +1,10 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/dashboard-page.json",
+  "id": "aa18c419-34e5-4aeb-8f3b-1b3da4449250",
+  "title": "AI Packshots",
+  "sidebar": {
+    "whenActive": {
+      "hideSidebar": true
+    }
+  }
+}
